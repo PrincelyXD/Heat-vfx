@@ -57,7 +57,7 @@ export const metadata: Metadata = {
     siteName: "Emerald Kwekowe",
     images: [
       {
-        url: "https://heat-vfx.vercel.app/meta-preview.png",
+        url: "https://heat-vfx.vercel.app/images/meta-preview.png",
         width: 1200,
         height: 630,
         alt: "Emerald Kwekowe - Full-Stack Engineer & Forbes Africa Under 30",
@@ -72,7 +72,7 @@ export const metadata: Metadata = {
     title: "Emerald Kwekowe - Full-Stack Engineer & Forbes Africa –",
     description:
       "Full-stack engineer with 7+ years of professional experience, 11+ years coding, and a Forbes Africa Under 30 recognition. Building scalable digital experiences across web, mobile, and cloud.",
-    images: ["https://heat-vfx.vercel.app/meta-preview.png"],
+    images: ["https://heat-vfx.vercel.app/images/meta-preview.png"],
     creator: "@emeraldkwekowe",
   },
 };
