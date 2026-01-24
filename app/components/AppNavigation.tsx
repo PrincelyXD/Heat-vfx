@@ -1,6 +1,6 @@
 "use client";
 import Link from "next/link";
-import React from "react";
+
 import {motion} from "framer-motion"
 const AppNavigation = () => {
   return (
@@ -9,12 +9,16 @@ const AppNavigation = () => {
         className="px-5 md:px-6 noisy-border h-fit flex items-center gap-x-3 justify-between max-w-352.5 ">
         <Link
           href="/"
-          className="font-rubik-glitch text-[42px] leading-[1.3] text-white"
+          className="font-rubik-glitch text-[36px] md:text-[42px] leading-[1.3] text-white"
         >
           {" "}
-          <span className="text-[#E22F2F]">H</span>EAT
+          <motion.span
+          initial={{ color: "#FFFFFF" }}
+          animate={{ color: "#E22F2F" }}
+          transition={{ duration: 0.5 }}
+          className="text-[#E22F2F]">H</motion.span>EAT
         </Link>
-        <span className="font-abel text-[17px] tracking-[14px] text-white ">
+        <span className="font-abel sm:ml-0 ml-auto text-sm sm:text-[17px] tracking-wide sm:tracking-[14px] text-white ">
           3D / VFX
         </span>
 

@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { Rubik_Glitch, Abel, K2D } from "next/font/google";
+import { Rubik_Glitch, Abel, K2D, Poppins } from "next/font/google";
 import "./globals.css";
 import AppNavigation from "./components/AppNavigation";
 
@@ -17,6 +17,11 @@ const k2d = K2D({
   variable: "--font-k2d",
   subsets: ["latin"],
   weight: ["400", "100", "200", "300", "500", "600", "700", "800", "800"],
+});
+const poppins = Poppins({
+  variable: "--font-poppins",
+  subsets: ["latin"],
+  weight: ["100", "200", "300", "400", "500", "600", "700", "800", "900"],
 });
 
 
@@ -48,11 +53,11 @@ export const metadata: Metadata = {
     title: "Emerald Kwekowe - Full-Stack Engineer & Forbes Africa Under 30",
     description:
       "Discover the work of Emerald Kwekowe: a full-stack engineer with 11+ years of coding experience, a retired product designer and 3D artist, and a Forbes Africa Under 30 honoree. Explore his expertise in building world-class software across web, mobile, and cloud.",
-    url: "https://emeralds-rd.vercel.app",
+    url: "https://heat-vfx.vercel.app",
     siteName: "Emerald Kwekowe",
     images: [
       {
-        url: "https://emeralds-rd.vercel.app/meta-preview.png",
+        url: "https://heat-vfx.vercel.app/meta-preview.png",
         width: 1200,
         height: 630,
         alt: "Emerald Kwekowe - Full-Stack Engineer & Forbes Africa Under 30",
@@ -67,7 +72,7 @@ export const metadata: Metadata = {
     title: "Emerald Kwekowe - Full-Stack Engineer & Forbes Africa –",
     description:
       "Full-stack engineer with 7+ years of professional experience, 11+ years coding, and a Forbes Africa Under 30 recognition. Building scalable digital experiences across web, mobile, and cloud.",
-    images: ["https://emeralds-rd.vercel.app/meta-preview.png"],
+    images: ["https://heat-vfx.vercel.app/meta-preview.png"],
     creator: "@emeraldkwekowe",
   },
 };
@@ -80,7 +85,7 @@ export default function RootLayout({
   return (
     <html lang="en">
       <body
-        className={`${rubik_glitch.variable} ${abel.variable}  antialiased`}
+        className={`${rubik_glitch.variable} ${abel.variable} ${k2d.variable} ${poppins.variable} antialiased`}
       >
         <AppNavigation />
         {children}
